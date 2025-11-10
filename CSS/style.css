@@ -1,0 +1,490 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#wrapper{
+    width:1200px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #FFFFFF;
+}
+
+/* Limitador de largura para o conteúdo principal em telas grandes */
+#container {
+    max-width: 1300px; /* Atendendo ao breakpoint de desktop */
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+
+/* ==========================================================================
+   Cabeçalho e Navegação
+   ========================================================================== */
+
+header {
+    background-color: #FFFFFF;
+    padding: 20px 0;
+    border-bottom: 3px solid #FFD700;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #0057B8;
+    font-size: 2em;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px; /* Espaçamento entre os links */
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #0057B8;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header nav ul li a:hover {
+    background-color: #0057B8;
+    color: #FFFFFF;
+}
+
+
+/* ==========================================================================
+   Conteúdo Principal (Main)
+   ========================================================================== */
+
+main {
+    padding: 40px 0; /* Espaçamento vertical */
+}
+
+main h2 {
+    color: #0057B8;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    text-align: center;
+    border-bottom: 2px solid #FFD700;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+main section {
+    margin-bottom: 50px;
+}
+
+.linkH1{
+    color: #0057B8;
+    text-decoration: none;
+}
+
+/* Estilos específicos para a Home Page */
+#banner {
+    text-align: center;
+}
+
+#banner img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#destaques {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    gap: 20px;
+}
+
+#destaques div {
+    background-color: #F9F9F9;
+    padding: 20px;
+    border-radius: 8px;
+    flex-basis: 30%; /* Define a base de tamanho para cada item */
+}
+
+
+/* ==========================================================================
+   Página Sobre
+   ========================================================================== */
+
+.Sobre {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* ==========================================================================
+   Página de Integrantes
+   ========================================================================== */
+
+.Nossa_Equipe {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.integrantes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.integrante {
+    background-color: #F9F9F9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    width: 250px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    
+}
+
+.integrante:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.integrante img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Deixa a foto redonda */
+    object-fit: cover;
+    border: 4px solid #FFD700;
+    margin-bottom: 15px;
+}
+
+.integrante h3 {
+    color: #0057B8;
+    margin-bottom: 10px;
+}
+
+.integrante p {
+    margin-bottom: 15px;
+}
+
+.integrante a {
+    color: #0057B8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.integrante a:hover {
+    text-decoration: underline;
+}
+
+
+/* ==========================================================================
+   Página de FAQ
+   ========================================================================== */
+
+.FAQ{
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+
+.faq-item {
+    background-color: #F9F9F9;
+    margin-bottom: 15px;
+    padding: 20px;
+    border-left: 5px solid #0057B8;
+    border-radius: 5px;
+    text-aling:
+}
+
+.faq-item h4 {
+    color: #0057B8;
+    margin-bottom: 5px;
+    text-align: center
+}
+
+
+/* ==========================================================================
+   Página de Contato e Formulário
+   ========================================================================== */
+.Contato {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.contato-wrapper {
+    display: flex;
+    gap: 40px;
+}
+
+#info-contato, #form-contato {
+    flex: 1;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+form button {
+    background-color: #0057B8;
+    color: #FFFFFF;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #00418C; /* Um azul um pouco mais escuro */
+}
+
+
+
+footer {
+    background-color: #333333;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+
+.Link_Para_Index a{
+    text-align: center;
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: #0057B8;
+}
+
+.Link_Para_Index a:hover{
+    text-decoration: underline;
+    color: #00418C;
+}
+
+.error-message {
+    color: #D8000C; 
+    font-size: 0.9em;
+    display: block;
+    margin-top: 5px;
+}
+
+.faq-item h4 {
+    cursor: pointer;
+    position: relative;
+    padding-right: 30px; 
+}
+
+.faq-item h4::after {
+    content: '+';
+    position: absolute;
+    right: 10px;
+    font-size: 1.5em;
+    color: #0057B8;
+    transition: transform 0.3s;
+}
+
+.faq-item h4.active::after {
+    transform: rotate(45deg);
+}
+
+.menu-toggle {
+    display: none; 
+    background: none;
+    border: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    z-index: 1002; 
+}
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background-color: #0057B8;
+    transition: all 0.3s ease;
+}
+
+.menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+.menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+
+@media (max-width: 1299px) {
+    #container {
+        max-width: 960px; 
+    }
+
+    #destaques div {
+        flex-basis: 31%; 
+    }
+}
+
+@media (max-width: 991px) {
+    #container {
+        max-width: 720px;
+    }
+
+    .menu-toggle {
+        display: flex; 
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    header nav {
+        position: fixed; 
+        top: 0;
+        right: -100%; 
+        width: 70%;
+        max-width: 300px;
+        height: 100vh;
+        background-color: #FFFFFF;
+        box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+        transition: right 0.4s ease;
+        padding-top: 100px; 
+        z-index: 1001;
+    }
+    
+    header nav.active {
+        right: 0; 
+    }
+
+    header nav ul {
+        flex-direction: column; 
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+    }
+    
+    header nav ul li a {
+        font-size: 1.3em;
+    }
+
+
+
+    #destaques {
+        flex-wrap: wrap; 
+        gap: 30px;
+    }
+
+    #destaques div {
+        flex-basis: 45%; 
+    }
+    
+    .contato-wrapper {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 767px) {
+    #container {
+        max-width: 540px;
+    }
+
+
+    #destaques div {
+        flex-basis: 100%;
+    }
+    
+    .integrantes-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .integrante {
+        width: 90%;
+        max-width: 350px;
+    }
+    
+    main h2 {
+        font-size: 2.2em;
+    }
+}
+
+
+@media (max-width: 599px) {
+    #container {
+        padding: 0 15px;
+    }
+    
+    body {
+        font-size: 15px;
+    }
+    
+    header {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .Link_Para_Index h1 {
+        font-size: 1.5em; 
+    }
+
+    main {
+        padding: 20px 0;
+    }
+
+    main h2 {
+        font-size: 1.9em;
+    }
+    
+    #banner img {
+        width: 100%; 
+    }
+
+    form input, form textarea, form button {
+        padding: 15px;
+        font-size: 1.1em;
+    }
+    
+    .faq-item h4 {
+        font-size: 1.1em;
+    }
+}
